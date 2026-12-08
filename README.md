@@ -64,6 +64,4 @@ Stock-and-Inventory-System/
 - User login and roles
 - Barcode scanning and billing
 
-## Author
 
-[Your Name], [Department], [University]
