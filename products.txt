@@ -1,0 +1,4 @@
+101|Shirt|Clothing|50|350.00|500.00|10|1
+102|Pant|Clothing|30|600.00|850.00|10|2
+103|T-Shirt|Clothing|4|250.00|400.00|5|1
+104|Jacket|Winter Wear|0|1200.00|1700.00|5|3
