@@ -1,5 +1,0 @@
-101 Rice_5kg Grocery 50 12.50 10
-102 Sugar Grocery 8 9.75 10
-103 Cooking_Oil Grocery 30 18.00 5
-104 Notebook Stationery 100 1.50 20
-105 Pen_Blue Stationery 12 0.50 25
