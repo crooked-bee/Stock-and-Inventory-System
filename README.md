@@ -78,5 +78,5 @@ Stock-and-Inventory-System/
 ## Authors
 
 - MD Redwanur Reza Sayeem (253-35-521)
-- Twinkle Sneha (ID here)
-- Apurbo Sarker (ID here)
+- Twinkle Sneha (253-35-210)
+- Apurbo Chandra Sarker (253-35-241)
