@@ -77,4 +77,6 @@ Stock-and-Inventory-System/
 
 ## Authors
 
-Group 2 (add names), Department of Software Engineering, Daffodil International University
+MD Redwanur Reza Sayeem ( 253-35-521)
+Twinkle Sneha ()
+Apurbo Sarker 
